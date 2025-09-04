@@ -58,22 +58,6 @@ Usage
 
 Each module contains examples to quickly get started:
 
-# Run an example LLM script
-cd 1.LLMs
-python example_llm.py
-
-# Run a text splitter example
-cd 10.Text_Splitters
-python text_split_example.py
-
-# Run a retriever example
-cd 12.Retrievers
-python retriever_example.py
-
-# Run a full workflow example
-cd 14.Examples
-python end_to_end.py
-
 Contributing
 
 Contributions are welcome! You can:
