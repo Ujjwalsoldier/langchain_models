@@ -56,16 +56,6 @@ pip install -r requirements.txt
 
 Usage
 
-Each module contains examples to quickly get started:
+Each module contains examples to quickly get started.
 
-Contributing
 
-Contributions are welcome! You can:
-
-Add new LLM integrations
-
-Implement new text splitters or retrievers
-
-Share end-to-end workflow examples
-
-Please open a PR or raise an issue for discussion.
